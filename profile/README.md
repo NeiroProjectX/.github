@@ -13,12 +13,32 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Swift-FA7343?logo=swift&logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/Swift-5.9-FA7343?logo=swift&logoColor=white" alt="Swift 5.9">
   <img src="https://img.shields.io/badge/iOS-17.0%2B-000000?logo=apple&logoColor=white" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-BE4041?logo=swift&logoColor=white" alt="SwiftUI">
   <img src="https://img.shields.io/badge/SwiftData-BE4041" alt="SwiftData">
   <img src="https://img.shields.io/badge/AVFoundation-BE4041" alt="AVFoundation">
-  <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-BE4041" alt="GPL-3.0-or-later">
+</p>
+
+<p align="center">
+  <a href="https://neiroprojectx.github.io">
+    <img src="https://img.shields.io/badge/官网-neiroprojectx.github.io-BE4041?logo=safari&logoColor=white&labelColor=1F1F23" alt="Neiro 官网">
+  </a>
+  <a href="https://github.com/NeiroProjectX/Neiro/releases">
+    <img src="https://img.shields.io/github/v/release/NeiroProjectX/Neiro?label=Release&logo=github&logoColor=white&labelColor=1F1F23&color=BE4041" alt="Latest Release">
+  </a>
+  <a href="https://t.me/+kwwQcfxFvU9kZjhi">
+    <img src="https://img.shields.io/badge/Telegram-Group-26A5E4?logo=telegram&logoColor=white&labelColor=1F1F23" alt="Telegram 交流群组">
+  </a>
+  <a href="https://github.com/NeiroProjectX/Neiro/issues">
+    <img src="https://img.shields.io/github/issues/NeiroProjectX/Neiro?label=Issues&logo=github&logoColor=white&labelColor=1F1F23&color=BE4041" alt="GitHub Issues">
+  </a>
+  <a href="https://afdian.com/a/yuunagi">
+    <img src="https://img.shields.io/badge/爱发电-支持作者-946CE6?logo=afdian&logoColor=white&labelColor=1F1F23" alt="爱发电支持作者">
+  </a>
+  <a href="https://github.com/NeiroProjectX/Neiro/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-GPL--3.0--or--later-BE4041?logo=opensourceinitiative&logoColor=white&labelColor=1F1F23" alt="GPL-3.0-or-later">
+  </a>
 </p>
 
 <p align="center">
@@ -33,6 +53,17 @@
 <p align="center">
   应用不托管音频，只通过公开接口读取元数据与播放地址。
 </p>
+
+<p align="center">
+  <a href="https://neiroprojectx.github.io"><strong>官方网站</strong></a> &nbsp;·&nbsp;
+  <a href="#features">核心特性</a> &nbsp;·&nbsp;
+  <a href="#details">功能明细</a> &nbsp;·&nbsp;
+  <a href="#build">安装与构建</a> &nbsp;·&nbsp;
+  <a href="#community">社区与支持</a> &nbsp;·&nbsp;
+  <a href="#license">隐私与许可</a>
+</p>
+
+<a id="features"></a>
 <h2 align="center">✦&nbsp; 核心特性 &nbsp;✦</h2>
 
 <table align="center">
@@ -72,6 +103,7 @@
   <img src="https://raw.githubusercontent.com/NeiroProjectX/.github/main/divider.png" width="320" height="6" alt="">
 </p>
 
+<a id="details"></a>
 <h2 align="center">✦&nbsp; 功能明细 &nbsp;✦</h2>
 
 <h4 align="center">浏览与发现</h4>
@@ -162,11 +194,12 @@ project.yml            XcodeGen 工程定义
 tools/                 构建、依赖准备与校验脚本
 ```
 
-<h2 align="center">✦&nbsp; 本地构建 &nbsp;✦</h2>
+<a id="build"></a>
+<h2 align="center">✦&nbsp; 安装与构建 &nbsp;✦</h2>
 
 <p align="center">
-  需要 macOS、Xcode 16+ 与 XcodeGen<br>
-  首次构建前需准备归档解压依赖，也可直接生成无签名 IPA 侧载
+  <strong>直接安装</strong>：前往 <a href="https://neiroprojectx.github.io"><strong>官方网站</strong></a> 查看展示与安装引导，或前往 <a href="https://github.com/NeiroProjectX/Neiro/releases"><strong>GitHub Releases</strong></a> 下载最新无签名 IPA。<br>
+  <strong>源码构建</strong>：需要 macOS、Xcode 16+ 与 XcodeGen，首次构建前需准备归档解压依赖。
 </p>
 
 ```bash
@@ -180,6 +213,37 @@ xcodegen generate && open Neiro.xcodeproj
   <img src="https://raw.githubusercontent.com/NeiroProjectX/.github/main/divider.png" width="320" height="6" alt="">
 </p>
 
+<a id="community"></a>
+<h2 align="center">✦&nbsp; 社区与支持 &nbsp;✦</h2>
+
+<p align="center">
+  <a href="https://neiroprojectx.github.io">
+    <img src="https://img.shields.io/badge/官网-neiroprojectx.github.io-BE4041?logo=safari&logoColor=white&labelColor=1F1F23" alt="Neiro 官网">
+  </a>
+  &nbsp;
+  <a href="https://t.me/+kwwQcfxFvU9kZjhi">
+    <img src="https://img.shields.io/badge/Telegram-Group-26A5E4?logo=telegram&logoColor=white&labelColor=1F1F23" alt="Telegram 交流群组">
+  </a>
+  &nbsp;
+  <a href="https://github.com/NeiroProjectX/Neiro/issues">
+    <img src="https://img.shields.io/github/issues/NeiroProjectX/Neiro?label=Issues&logo=github&logoColor=white&labelColor=1F1F23&color=BE4041" alt="GitHub Issues">
+  </a>
+  &nbsp;
+  <a href="https://afdian.com/a/yuunagi">
+    <img src="https://img.shields.io/badge/爱发电-支持作者-946CE6?logo=afdian&logoColor=white&labelColor=1F1F23" alt="爱发电支持作者">
+  </a>
+</p>
+
+<p align="center">
+  访问 <a href="https://neiroprojectx.github.io"><strong>官方网站</strong></a> 查看功能展示与安装说明；功能建议与问题排查欢迎加入 <a href="https://t.me/+kwwQcfxFvU9kZjhi"><strong>Telegram 交流群组</strong></a> 或提交 <a href="https://github.com/NeiroProjectX/Neiro/issues"><strong>GitHub Issues</strong></a><br>
+  如果 Neiro 对你的日常聆听有所帮助，欢迎前往 <a href="https://afdian.com/a/yuunagi"><strong>爱发电主页（afdian.com/a/yuunagi）</strong></a> 支持项目持续维护
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NeiroProjectX/.github/main/divider.png" width="320" height="6" alt="">
+</p>
+
+<a id="license"></a>
 <h2 align="center">✦&nbsp; 数据 · 隐私 · 版权 &nbsp;✦</h2>
 
 <p align="center">
